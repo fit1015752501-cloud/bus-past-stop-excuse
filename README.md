@@ -17,8 +17,9 @@ Bounty: https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one
 node main.ts
 ```
 
-Node 22, standard library only. Writes `entry.txt` to
-`$MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`.
+Node 22, standard library only, no network. Writes `entry.txt` to
+`$MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`. The sentence is
+the bus's own excuse, spoken in first person, in a single line.
 
 ---
 
